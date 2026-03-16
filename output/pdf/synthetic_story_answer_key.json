@@ -1,0 +1,89 @@
+{
+  "document": "synthetic_story_package.pdf",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fact",
+      "question": "What date does Mara Vane arrive in Brindle Pier?",
+      "answer": "April 14, 1926",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "type": "fact",
+      "question": "What room does Mara rent above the salt shop?",
+      "answer": "Room 3B",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "type": "fact",
+      "question": "What cargo name appears in the last complete ledger entry?",
+      "answer": "Orchard Glass",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "type": "fact",
+      "question": "When did the lantern prism crack?",
+      "answer": "October 3, 1919",
+      "page": 3
+    },
+    {
+      "id": "q5",
+      "type": "fact",
+      "question": "Which merchant has a silver cane and one green glove?",
+      "answer": "Ivo Mercer",
+      "page": 4
+    },
+    {
+      "id": "q6",
+      "type": "fact",
+      "question": "Which warehouse is circled on the map?",
+      "answer": "Warehouse Nine",
+      "page": 4
+    },
+    {
+      "id": "q7",
+      "type": "fact",
+      "question": "What tune does the music box play?",
+      "answer": "The Turning Current",
+      "page": 6
+    },
+    {
+      "id": "q8",
+      "type": "fact",
+      "question": "What was Orchard Glass really used as a code name for?",
+      "answer": "Evacuees fleeing the quarantine riots in North Beacon",
+      "page": 7
+    },
+    {
+      "id": "q9",
+      "type": "fact",
+      "question": "Whose daughter is Lina Rowe?",
+      "answer": "Captain Elian Rowe's daughter",
+      "page": 9
+    },
+    {
+      "id": "q10",
+      "type": "paraphrase",
+      "question": "Why did Ivo keep the midnight bell ritual alive?",
+      "answer": "To guide Lina Rowe and the smugglers bringing her medicine safely to shore",
+      "page": 9
+    },
+    {
+      "id": "q11",
+      "type": "cross_section",
+      "question": "Which three items does Mara place in the lantern archive after rewriting the ledger?",
+      "answer": "The music box, the brass compass, and Agnes's red-twine notebook",
+      "page": 10
+    },
+    {
+      "id": "q12",
+      "type": "cross_section",
+      "question": "What two clues connect the midnight bell to the hidden rescue route?",
+      "answer": "The note about the seventh post in the music box and the letters hidden beside the black post",
+      "page": 6
+    }
+  ]
+}

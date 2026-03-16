@@ -1,0 +1,14 @@
+.env
+.venv/
+.venv_old/
+.pytest_cache/
+.worktrees/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+_backup_local_main/
+/Book_RAG/
+main.py
+tmp/
+data/
